@@ -1,0 +1,34 @@
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 34px 16px 0;
+  box-sizing: border-box;
+}
+
+.header__logo {
+  display: block;
+  width: 254px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media screen and (max-width: 1024px) {
+  .header {
+    max-width: 768px;
+    padding-top: 30px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .header {
+    max-width: 100%;
+    padding-top: 20px;
+  }
+
+  .header__logo {
+    width: 180px;
+  }
+}

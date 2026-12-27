@@ -1,0 +1,35 @@
+.footer {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 92px 48px 24px;
+  box-sizing: border-box;
+}
+
+.footer__copyright {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.14;
+  text-align: center;
+}
+
+/* Tablet (ex.: 768px) */
+@media screen and (max-width: 1024px) {
+  .footer {
+    max-width: 768px;
+    padding: 88px 24px 24px;
+  }
+}
+
+/* Mobile (ex.: 320px - 767px) */
+@media screen and (max-width: 767px) {
+  .footer {
+    max-width: 100%;
+    padding: 64px 16px 24px;
+  }
+
+  .footer__copyright {
+    line-height: 1;
+  }
+}
